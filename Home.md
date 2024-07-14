@@ -1,4 +1,4 @@
-Prospector seeks to provide an approximate view of asteroid ore content at great distance, with customizable speed and resolution.
+Prospector seeks to provide an approximate view of asteroid ore content at great distance, with customizable speed and resolution.  Scan data is kept locally per client and is persistent between sessions.  Consider it your personal cloud storage that all of your compatible Ore Detectors can access.
 
 ### Users will need to bind their ore detector to the hotbar, and will have several actions available:
 - **_Toggle active scanning_** will turn active scanning on/off.  If this is on, your HUD will populate with symbols and information for nearby asteroids.  You must have this mode on to scan asteroids for their ore content.  Aiming the circle (via panning the camera or moving your ship) changes where scans are occurring, and will display any available detailed information for the asteroid at the center.
