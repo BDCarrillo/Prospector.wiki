@@ -12,7 +12,7 @@ Prospector seeks to provide an approximate view of asteroid ore content at great
 ### World Settings:
 There are two configurable files that are in the world's storage folder.
 - _**CustomOreTags**_ this defines the shorthand for custom ores when GPS tags are created.  Refer to the automatically created example to see the formatting structure.  Note there is no character limit, but keep it reasonable.  Industrial Overhaul and Better Stone ore types are already formatted by Prospector internally.
-- _**ScannerConfigs**_ this defines the scanner details, and is expanded upon here: 
+- _**ScannerConfigs**_ this defines the scanner details, and is expanded upon here: [Scanner-Config](https://github.com/BDCarrillo/Prospector/wiki/Scanner-Config)
 
 ### Limitations:
 - Does not work in grav wells >0.2g or for planets/boulders!  Other mods handle planetary scanning really well!
