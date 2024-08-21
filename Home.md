@@ -1,3 +1,5 @@
+Worskhop link: [https://steamcommunity.com/sharedfiles/filedetails/?id=3289462382](https://steamcommunity.com/sharedfiles/filedetails/?id=3289462382)
+
 Prospector seeks to provide an approximate view of asteroid ore content at great distance, with customizable speed and resolution.  Scan data is kept locally per client and is persistent between sessions.  Consider it your personal cloud storage that all of your compatible Ore Detectors can access.  When up close to an asteroid you'll need to rely on your Ore Detector itself for precise locations of ore.
 
 Vanilla ore detectors are brought over with example configurations.  The current configurations can be seen in-game in the client settings menu.
