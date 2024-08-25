@@ -1,6 +1,6 @@
 Prospector includes the vanilla large grid and small grid ore detectors.  For other modded ones, you will need to add a definition.  
 
-The config file for your world can be found at: %AppData%\Roaming\SpaceEngineers\Saves\profile id #\your world name\Storage\3289462382.sbm_Prospector
+The config file for your world can be found at: %AppData%\Roaming\SpaceEngineers\Saves\profile id #\your world name\Storage\3289462382.sbm_Prospector\ScannerConfigs.cfg
 
 ### Fields:
 
